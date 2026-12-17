@@ -1,0 +1,26 @@
+# Dependencies and Nuxt output
+node_modules/
+.nuxt/
+.output/
+dist/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and local tooling
+*.log
+.npm/
+*.tsbuildinfo
+coverage/
+.cache/
+.vite/
+
+# Operating system / editors
+.DS_Store
+Thumbs.db
+.idea/
+
+# Local Codex instructions
+/AGENTS.md

@@ -1,0 +1,478 @@
+[
+  {
+    "id": "early-web",
+    "label": "Web Designer",
+    "company": "Marketing Concepts",
+    "role": "Web Designer",
+    "date": {
+      "year": 2000,
+      "label": "Early 2000s"
+    },
+    "paragraphs": [
+      [
+        {
+          "text": "I started my web design career at Marketing Concepts, building websites with Adobe "
+        },
+        {
+          "text": "Dreamweaver and Fireworks",
+          "strong": true
+        },
+        {
+          "text": ". Little did I know I'd return years later to the company it would eventually become, working with an entirely different generation of tools."
+        }
+      ]
+    ]
+  },
+  {
+    "id": "eneighborhoods",
+    "label": "eNeighborhoods",
+    "company": "eNeighborhoods",
+    "role": "Design Team Manager | Real Estate Technology",
+    "date": {
+      "year": 2003,
+      "label": "2003–2005"
+    },
+    "paragraphs": [
+      [
+        {
+          "text": "At eNeighborhoods, I designed real estate websites for agents and brokers connected to Realtor.com and redesigned back-office software interfaces. When my manager moved on, I stepped into the role of "
+        },
+        {
+          "text": "Design Team Manager",
+          "strong": true
+        },
+        {
+          "text": ", gaining valuable leadership experience early in my career."
+        }
+      ],
+      [
+        {
+          "text": "The relationships I built here would open doors for years to come, including a connection with a director who would later launch "
+        },
+        {
+          "text": "BOOKT",
+          "strong": true
+        },
+        {
+          "text": "."
+        }
+      ]
+    ]
+  },
+  {
+    "id": "startups-agency",
+    "label": "Startups & Agency",
+    "company": "CTV24 & 304 Media",
+    "role": "Web Design | Startups & Digital Agency",
+    "date": {
+      "year": 2005,
+      "label": "2005–2007"
+    },
+    "paragraphs": [
+      [
+        {
+          "text": "After eNeighborhoods, I explored two different creative environments, an online television startup called "
+        },
+        {
+          "text": "CTV24",
+          "strong": true
+        },
+        {
+          "text": " and a small design agency called "
+        },
+        {
+          "text": "304 Media",
+          "strong": true
+        },
+        {
+          "text": ". Both gave me the opportunity to expand my web design skills and experience different approaches to creative problem-solving."
+        }
+      ],
+      [
+        {
+          "text": "My former manager from eNeighborhoods later introduced me to "
+        },
+        {
+          "text": "College.com",
+          "strong": true
+        },
+        {
+          "text": ", opening the door to my next chapter."
+        }
+      ]
+    ]
+  },
+  {
+    "id": "college-com",
+    "label": "College.com",
+    "company": "College.com",
+    "date": {
+      "year": 2007,
+      "label": "2007"
+    },
+    "role": "Senior Designer | Branding & Social Platform Design",
+    "paragraphs": [
+      [
+        {
+          "text": "College.com was my first experience working in a hybrid environment. As "
+        },
+        {
+          "text": "Senior Designer",
+          "strong": true
+        },
+        {
+          "text": ", I helped establish the startup’s visual identity, designing its logo, website, landing pages and marketing materials for a social networking platform with a concept similar to Facebook."
+        }
+      ],
+      [
+        {
+          "text": "The relationships I built here would eventually lead to opportunities with "
+        },
+        {
+          "text": "InstaManager, SKYCIG, JoyCig and SmartMat",
+          "strong": true
+        },
+        {
+          "text": "."
+        }
+      ]
+    ]
+  },
+  {
+    "id": "bookt",
+    "label": "BOOKT / InstaManager",
+    "company": "BOOKT / InstaManager",
+    "date": {
+      "year": 2008,
+      "label": "2008–2014"
+    },
+    "role": "Senior Web Designer | Product Design, UI/UX & Front-End Development",
+    "dictionary": {
+      "word": "bookt",
+      "pronunciation": "/bʊkt/",
+      "partOfSpeech": "proper noun",
+      "definition": "Pronounced “booked.” A vacation-rental technology startup."
+    },
+    "highlights": [
+      {
+        "label": "Brand Development & Marketing",
+        "content": [
+          {
+            "text": "Helped establish BOOKT’s visual identity and digital presence, designing its logo, website, business cards, brochures, PowerPoint presentations, and marketing materials for trade shows and conferences."
+          }
+        ]
+      },
+      {
+        "label": "Product Design",
+        "content": [
+          {
+            "text": "Created wireframes, mockups, application interfaces and workflows for vacation rental management software."
+          }
+        ]
+      },
+      {
+        "label": "Front-End Development",
+        "content": [
+          {
+            "text": "Built responsive websites and application interfaces using HTML, CSS, Sass (SCSS) and Bootstrap. This was also my first experience working in Microsoft Visual Studio within a .NET Framework environment."
+          }
+        ]
+      },
+      {
+        "label": "Acquisition",
+        "content": [
+          {
+            "text": "In January 2014, RealPage (NASDAQ: RP) acquired BOOKT assets, including InstaManager, for a reported $9.2 million."
+          }
+        ],
+        "source": {
+          "href": "https://www.sec.gov/Archives/edgar/data/1286225/000128622515000014/rp-20141231x10k.htm",
+          "label": "RealPage SEC filing"
+        }
+      }
+    ],
+    "paragraphs": [
+      [
+        {
+          "text": "This was my opportunity to help build a technology startup from the ground up. At BOOKT, I helped establish the brand and design and develop InstaManager, a SaaS platform that helped vacation rental professionals manage their properties and businesses."
+        }
+      ]
+    ]
+  },
+  {
+    "id": "freelance",
+    "label": "Freelance Projects",
+    "company": "Freelance Projects",
+    "date": {
+      "year": 2008,
+      "label": "2008–2014"
+    },
+    "role": "Product Design, Branding, Web Design & Marketing",
+    "subtitle": "SkyCig, JoyCig & SmartMat",
+    "highlights": [
+      {
+        "label": "SKYCIG",
+        "content": [
+          {
+            "text": "Designed the company’s logo, website, product packaging, retail displays and advertising campaigns, including advertisements featured in the London Underground. Lorillard (NYSE: LO) acquired SKYCIG in 2013 for up to £60 million."
+          }
+        ],
+        "source": {
+          "href": "https://www.prnewswire.com/news-releases/lorillard-inc-acquires-british-based-skycig-expanding-its-electronic-cigarette-business-225948541.html",
+          "label": "Lorillard announcement"
+        }
+      },
+      {
+        "label": "JoyCig",
+        "content": [
+          {
+            "text": "Designed the company’s logo, website, product packaging, visual identity and marketing materials."
+          }
+        ]
+      },
+      {
+        "label": "SmartMat",
+        "content": [
+          {
+            "text": "Designed the logo, visual identity, Indiegogo campaign page, brochure, instructional graphics and supporting marketing materials. The campaign raised $399,407 against a $110,000 goal, achieving 363% of its funding target."
+          }
+        ],
+        "source": {
+          "href": "https://www.backerkit.com/projects/smartmat-the-world-s-first-intelligent-yoga-mat",
+          "label": "Campaign results"
+        }
+      }
+    ],
+    "paragraphs": [
+      [
+        {
+          "text": "Alongside my full-time work, I collaborated with emerging startups to help bring their products and brands to life, from initial concepts and visual identities to product packaging, websites and advertising campaigns."
+        }
+      ]
+    ]
+  },
+  {
+    "id": "kigo-realpage",
+    "label": "Kigo / RealPage",
+    "company": "Kigo / RealPage",
+    "date": {
+      "year": 2014,
+      "label": "2014–2019"
+    },
+    "role": "UI/UX Designer | SaaS Products, Front-End Development & Team Leadership",
+    "highlights": [
+      {
+        "label": "UI/UX Design",
+        "content": [
+          {
+            "text": "Created user flows, wireframes, mockups and interactive prototypes using Sketch and Adobe XD."
+          }
+        ]
+      },
+      {
+        "label": "Design Libraries",
+        "content": [
+          {
+            "text": "Created and maintained reusable design libraries to promote consistency across applications and streamline the design process."
+          }
+        ]
+      },
+      {
+        "label": "Front-End Development",
+        "content": [
+          {
+            "text": "Developed responsive interfaces using HTML, CSS, Sass (SCSS) and Bootstrap within Microsoft Visual Studio and the .NET Framework environment."
+          }
+        ]
+      },
+      {
+        "label": "International Collaboration",
+        "content": [
+          {
+            "text": "Worked remotely with product managers and developers in Barcelona, Spain, within an Agile environment."
+          }
+        ]
+      },
+      {
+        "label": "Team Leadership",
+        "content": [
+          {
+            "text": "Led a remote team developing WordPress templates and plugins for a vacation rental platform."
+          }
+        ]
+      },
+      {
+        "label": "Executive & Marketing Support",
+        "content": [
+          {
+            "text": "Designed presentations and visual materials for senior executives and annual conferences."
+          }
+        ]
+      },
+      {
+        "label": "Acquisition & Growth",
+        "content": [
+          {
+            "text": "RealPage (NASDAQ: RP) acquired Kigo in June 2014 for $36.2 million."
+          }
+        ],
+        "source": {
+          "href": "https://www.sec.gov/Archives/edgar/data/1286225/000128622515000014/rp-20141231x10k.htm",
+          "label": "RealPage SEC filing"
+        }
+      }
+    ],
+    "paragraphs": [
+      [
+        {
+          "text": "Following the acquisition of BOOKT, I joined RealPage, continuing my work in vacation rental technology while collaborating with an international team based in Barcelona, Spain."
+        }
+      ]
+    ]
+  },
+  {
+    "id": "ability",
+    "label": "Ability Commerce",
+    "company": "Ability Commerce",
+    "date": {
+      "year": 2020,
+      "label": "2020–2026"
+    },
+    "role": "Lead UI/UX Designer & Front-End Developer | Enterprise Software & E-Commerce",
+    "image": {
+      "src": "/projects/ability-commerce-website/cover-ability-corp.png",
+      "alt": "Ability Commerce corporate website design shown across devices"
+    },
+    "link": {
+      "href": "/work/ability-commerce-website",
+      "label": "Explore the Work"
+    },
+    "paragraphs": [
+      [
+        {
+          "text": "In a full-circle career moment, I returned to the company where it all began. Marketing Concepts had evolved into Ability Commerce, and this time I was helping modernize enterprise software and e-commerce experiences. From Dreamweaver and Fireworks to Angular and TypeScript, quite a journey."
+        }
+      ]
+    ],
+    "highlights": [
+      {
+        "label": "Enterprise Modernization",
+        "content": [
+          {
+            "text": "Helped transform a legacy desktop application into a modern, responsive cloud platform, redesigning interfaces, navigation and workflows across nearly all business modules."
+          }
+        ]
+      },
+      {
+        "label": "UI/UX Design",
+        "content": [
+          {
+            "text": "Created user flows, wireframes, mockups and interactive prototypes using Adobe XD, Figma, Photoshop and Illustrator."
+          }
+        ]
+      },
+      {
+        "label": "Design Libraries",
+        "content": [
+          {
+            "text": "Created and maintained reusable design libraries in both Adobe XD and Figma to improve consistency and streamline design and development."
+          }
+        ]
+      },
+      {
+        "label": "Front-End Development",
+        "content": [
+          {
+            "text": "Developed responsive interfaces and reusable components using HTML, CSS, Sass (SCSS), Bootstrap, Angular, TypeScript and PrimeNG."
+          }
+        ]
+      },
+      {
+        "label": "Point-of-Sale Redesign",
+        "content": [
+          {
+            "text": "Conducted hands-on UX research in retail stores to better understand checkout workflows and redesign the POS experience."
+          }
+        ]
+      },
+      {
+        "label": "E-Commerce",
+        "content": [
+          {
+            "text": "Designed and developed responsive storefronts, shopping experiences, checkout processes and WordPress websites."
+          }
+        ]
+      },
+      {
+        "label": "Cross-Functional Collaboration",
+        "content": [
+          {
+            "text": "Worked closely with product managers, business analysts, developers and stakeholders in an Agile environment using Jira."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "current",
+    "label": "Still Evolving",
+    "company": "RoyVella.com & Creative Projects",
+    "date": {
+      "label": "Present"
+    },
+    "role": "Personal Projects, Professional Development & Emerging Technologies",
+    "link": {
+      "href": "/work",
+      "label": "See What I’ve Been Making"
+    },
+    "paragraphs": [
+      [
+        {
+          "text": "I'm still designing, building and learning. These days, I'm rebuilding my personal portfolio, exploring new technologies and finding ways to incorporate AI into my design and development workflow."
+        }
+      ]
+    ],
+    "highlights": [
+      {
+        "label": "Personal Portfolio",
+        "content": [
+          {
+            "text": "Designed and developed RoyVella.com using Vue.js, Nuxt, Bootstrap and Sass (SCSS)."
+          }
+        ]
+      },
+      {
+        "label": "Continued Learning",
+        "content": [
+          {
+            "text": "Expanding my knowledge of JavaScript, TypeScript, React and Next.js."
+          }
+        ]
+      },
+      {
+        "label": "AI-Assisted Development",
+        "content": [
+          {
+            "text": "Exploring AI-powered tools for rapid prototyping, development, troubleshooting and creative experimentation."
+          }
+        ]
+      },
+      {
+        "label": "Web Accessibility",
+        "content": [
+          {
+            "text": "Completed Section 508 professional development training through the U.S. General Services Administration (GSA)."
+          }
+        ]
+      },
+      {
+        "label": "Creative Exploration",
+        "content": [
+          {
+            "text": "Experimenting with interactive experiences, animation, 3D design and creative coding."
+          }
+        ]
+      }
+    ]
+  }
+]
